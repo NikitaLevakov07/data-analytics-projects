@@ -11,6 +11,7 @@
 | Retention & Cohorts | SQL, pandas, retention | Запланирован |
 | A/B Test Analysis | Статистика, Python | Запланирован |
 | Product Dashboard | BI, продуктовые метрики | Запланирован |
+| [Intelligent Market Analyzer](06-intelligent-market-analyzer/) | Анализ рынка, ML, FastAPI, Airflow | Запланирован |
 
 ## Стандарт проекта
 
